@@ -1,0 +1,12 @@
+{
+  "name": "happy_new_year",
+  "version": "1.0.0",
+  "description": "Happy New Year static site with Node.js server and background music",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
